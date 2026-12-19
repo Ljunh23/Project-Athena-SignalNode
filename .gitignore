@@ -1,0 +1,7 @@
+# 이 폴더에는 툴체인, 툴킷, 모델 원본, 실험 폴더가 함께 있다.
+# 저장소에는 아래에서 허용한 것만 올린다. (각 노드의 세부 제외 규칙은 노드 폴더의 .gitignore)
+/*
+!/.gitignore
+!/README.md
+!/signal-node/
+!/.gitattributes
