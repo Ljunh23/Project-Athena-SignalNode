@@ -158,3 +158,9 @@ TOPST_PI_URL=http://127.0.0.1:8766 bun recorder/main.ts
 
 - [docs/README.md](docs/README.md): 설계 문서 목차.
 - [BUILD_PLAN.md](BUILD_PLAN.md): 패키지 P0부터 P7까지, 누가 어떤 파일을 맡는지, 우선순위.
+## Pathfinder 초기 하드웨어 검증
+
+- Raspberry Pi 5와 TOPST AI-G 간 네트워크 연결 및 SSH/SCP 통신 확인
+- FFmpeg 기반 BEV-CAM 영상 수집 및 이미지 전송
+- YOLOv8s NPU 기반 사람 검출 스모크 테스트
+- 검출 결과 이미지 확인 및 테스트 데이터 수집
